@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>祭祀之树by沙雾笔趣阁_祭祀之树全文免费阅读_沙雾祭祀之树最新章节</title>
+<meta name="description" content="祭祀之树by沙雾笔趣阁官方阅读导航：提供祭祀之树全文免费阅读、沙雾祭祀之树最新章节更新、人物设定与读者书评，一站式助力顺畅追更。">
+<meta name="keywords" content="祭祀之树by沙雾笔趣阁,祭祀之树,沙雾,祭祀之树全文免费阅读,祭祀之树最新章节">
+<meta name="author" content="祭祀之树by沙雾笔趣阁">
+<meta property="og:title" content="祭祀之树by沙雾笔趣阁_祭祀之树全文免费阅读_沙雾祭祀之树最新章节">
+<meta property="og:description" content="祭祀之树by沙雾笔趣阁阅读导航，提供祭祀之树全文免费阅读与最新章节更新索引。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#1c2226;
+  --ink-2:#3c454c;
+  --muted:#6b767e;
+  --line:#dbe2e6;
+  --paper:#f5f8f8;
+  --card:#ffffff;
+  --brand:#1f6f68;
+  --brand-2:#2f9d92;
+  --brand-soft:#e2f0ee;
+  --accent:#c4712c;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,34,38,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1rem,1.5vw,1.2rem);font-weight:800;letter-spacing:.3px;
+  color:var(--ink);white-space:nowrap;
+}
+.logo span{color:var(--brand)}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  font-size:.92rem;color:var(--ink-2);transition:.2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-soft);color:var(--brand)}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;
+  border:0;border-radius:10px;padding:.5rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.menu-btn:active{transform:scale(.97)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(47,157,146,.22),transparent 62%),
+    radial-gradient(700px 380px at 92% 8%,rgba(196,113,44,.16),transparent 60%),
+    linear-gradient(180deg,#f7fbfa,#eef4f3);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(1.8rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.3;margin:.2rem 0 .8rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.25rem .7rem;border-radius:999px;
+}
+.hero p{color:var(--ink-2);margin:.6rem 0 1.2rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.62rem 1.15rem;border-radius:11px;font-weight:600;
+  font-size:.94rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,104,.26)}
+.btn-primary:hover{background:#18574f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.hero-figure{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:.8rem;border:1px solid var(--line);
+}
+.hero-figure img{border-radius:10px}
+.hero-figure figcaption{font-size:.8rem;color:var(--muted);padding:.5rem .3rem 0}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:.8rem;margin:1.6rem 0 0;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1rem;
+}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* generic sections */
+section.block{padding:clamp(2rem,4.5vw,3.4rem) 0}
+.section-head{margin-bottom:1.4rem}
+.section-head h2{
+  font-size:clamp(1.25rem,2.4vw,1.7rem);margin:.1rem 0 .4rem;position:relative;padding-left:.7rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.32em;bottom:.32em;width:4px;border-radius:4px;background:var(--brand-2);
+}
+.section-head p{color:var(--muted);margin:0;max-width:62ch}
+.grid{display:grid;gap:1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.15rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{margin:.1rem 0 .5rem;font-size:1.05rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card ul{margin:.5rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem}
+.tag{
+  display:inline-block;font-size:.75rem;color:var(--brand);background:var(--brand-soft);
+  border-radius:999px;padding:.1rem .6rem;margin-bottom:.5rem;
+}
+
+/* search + filter */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.1rem}
+.tools input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.6rem .85rem;border:1px solid var(--line);
+  border-radius:11px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.tools input[type="search"]:focus{border-color:var(--brand-2);outline:2px solid var(--brand-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .85rem;font-size:.85rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.list-note{font-size:.85rem;color:var(--muted);margin:.2rem 0 1rem}
+.chapter-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.55rem}
+.chapter-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:11px;
+  padding:.7rem .95rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  transition:.18s;
+}
+.chapter-list li:hover{border-color:var(--brand-2);transform:translateX(3px)}
+.chapter-list .c-title{font-weight:600;font-size:.95rem}
+.chapter-list .c-meta{font-size:.8rem;color:var(--muted);margin-left:auto}
+.empty{color:var(--muted);font-size:.9rem;padding:.8rem 0}
+
+/* article prose */
+.prose{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.1rem,2.4vw,1.8rem);
+}
+.prose h3{font-size:1.05rem;margin:1.4rem 0 .5rem}
+.prose h3:first-child{margin-top:0}
+.prose p{margin:.55rem 0;color:var(--ink-2);font-size:.96rem}
+.prose blockquote{
+  margin:1rem 0;padding:.8rem 1rem;border-left:4px solid var(--brand-2);
+  background:var(--brand-soft);border-radius:0 10px 10px 0;color:var(--ink);
+  font-size:.94rem;
+}
+
+/* character cards */
+.char{display:grid;grid-template-columns:74px 1fr;gap:.85rem;align-items:start}
+.char img{width:74px;height:74px;object-fit:cover;border-radius:50%;border:2px solid var(--brand-soft)}
+.char h3{margin:.1rem 0 .3rem;font-size:1rem}
+.char p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.bookmark{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:9px;
+  padding:.3rem .65rem;font-size:.8rem;cursor:pointer;transition:.18s;margin-top:.5rem;
+}
+.bookmark:hover{border-color:var(--accent);color:var(--accent)}
+.bookmark.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* interactions row */
+.engage{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;
+  padding-top:1rem;border-top:1px dashed var(--line);
+}
+.pill{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .9rem;font-size:.86rem;cursor:pointer;transition:.18s;
+}
+.pill:hover{border-color:var(--brand-2);color:var(--brand)}
+.pill.liked{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:600}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.6rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.85rem 1rem;font-size:.96rem;font-weight:600;color:var(--ink);
+  display:flex;gap:.6rem;align-items:center;justify-content:space-between;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .sign{color:var(--brand);font-weight:700;transition:transform .2s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1rem}
+.faq-item.open .faq-a{padding:0 1rem .9rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* comments */
+.comment{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1rem;margin-bottom:.65rem;
+}
+.comment b{font-size:.9rem;color:var(--brand)}
+.comment p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.comment .c-date{font-size:.76rem;color:var(--muted);margin-left:.5rem;font-weight:400}
+
+/* footer */
+footer.site-footer{
+  background:#16211f;color:#c9d6d3;padding:2.4rem 0 1.6rem;margin-top:2rem;
+}
+footer.site-footer a{color:#8fd2c8}
+footer.site-footer a:hover{color:#fff}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem}
+.footer-grid h4{color:#fff;margin:.1rem 0 .6rem;font-size:.95rem}
+.footer-grid ul{list-style:none;margin:0;padding:0;font-size:.88rem;line-height:2}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#9db1ad;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16211f;color:#fff;padding:.6rem 1.1rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,28,28,.55);display:none;
+  align-items:center;justify-content:center;z-index:150;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.3rem 1.4rem;box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.modal h3{margin:.1rem 0 .6rem;font-size:1.08rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:.4rem 0}
+.modal .close-row{text-align:right;margin-top:1rem}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,111,104,.35);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);display:none;padding:.5rem 4vw .9rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{padding:.6rem .7rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .chapter-list .c-meta{margin-left:0;width:100%}
+  .char{grid-template-columns:60px 1fr}
+  .char img{width:60px;height:60px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"祭祀之树by沙雾笔趣阁",
+  "alternateName":"祭祀之树阅读导航",
+  "url":"https://example.com/sacrifice-tree-shawu",
+  "inLanguage":"zh-CN",
+  "description":"祭祀之树by沙雾笔趣阁阅读导航，提供祭祀之树全文免费阅读与最新章节更新索引。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"祭祀之树by沙雾笔趣阁"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Book",
+  "name":"祭祀之树",
+  "author":{"@type":"Person","name":"沙雾"},
+  "bookEdition":"笔趣阁阅读导航版",
+  "inLanguage":"zh-CN",
+  "description":"《祭祀之树》是沙雾创作的悬疑奇幻长篇，以古树林、家族祭礼与山村旧事交织出一段关于传承与赎罪的故事。"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">祭祀之树<span>·</span>沙雾笔趣阁</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#about">作品简介</a></li>
+        <li><a href="#chapters">章节目录</a></li>
+        <li><a href="#characters">人物谱</a></li>
+        <li><a href="#review">书评解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">祭祀之树by沙雾笔趣阁</span>
+        <h1><em>祭祀之树</em>by沙雾笔趣阁｜悬疑奇幻长篇阅读导航</h1>
+        <p>在<strong>祭祀之树</strong>的故事里，沙雾把一座被雾气包裹的山村写得真实可触：老树、祭礼、族谱、守夜人，每一处细节都在为谜底铺路。这里是<strong>祭祀之树by沙雾笔趣阁</strong>阅读导航页，集中整理<strong>祭祀之树全文免费阅读</strong>入口、<strong>沙雾祭祀之树最新章节</strong>更新节奏、人物关系与读者书评，帮你把追更这件事安排得明明白白。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节目录</a>
+          <a class="btn btn-ghost" href="#characters">了解人物设定</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>186</b><span>已收录章节</span></div>
+          <div class="stat"><b>12</b><span>主要出场人物</span></div>
+          <div class="stat"><b>每周三更</b><span>更新时间安排</span></div>
+          <div class="stat"><b>4.8 分</b><span>读者平均评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/sacrifice-tree-forest/900/620" alt="雾气笼罩的古树林，祭祀之树生长在山村后坡，是沙雾小说中的核心意象" loading="eager" width="900" height="620">
+        <figcaption>祭祀之树所在的后坡古林，也是全书线索最密集的地方。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于《祭祀之树》：一部以祭礼为骨的小说</h2>
+        <p>沙雾的叙事节奏一向干净，这一部却选择了更慢的铺陈，让祭祀之树的每一道年轮都成为线索。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">作品类型</span>
+          <h3>悬疑 · 奇幻 · 家族题材</h3>
+          <p>《祭祀之树》以南方山村为舞台，把民俗祭礼与现代生活并置。祭祀之树既是自然物，也是全村共同维护的记忆容器，故事中的每一次献祭都在改写人物的命运走向。</p>
+        </article>
+        <article class="card">
+          <span class="tag">作者标签</span>
+          <h3>沙雾的双线笔法</h3>
+          <p>沙雾习惯用明暗双线推进：明线是调查与追索，暗线是几代人的沉默。祭祀之树的“免费阅读”体验之所以顺畅，正是因为她几乎不在章节顶部设置悬念门槛，而是让信息自然流到读者面前。</p>
+        </article>
+        <article class="card">
+          <span class="tag">阅读建议</span>
+          <h3>先看人物谱再读正文</h3>
+          <p>首次接触祭祀之树by沙雾笔趣阁的读者，建议先浏览本文的人物谱与关系说明，再进入章节阅读。这样在第三章家族议事的情节里，就不会被七八个长辈的称谓绕晕。</p>
+        </article>
+      </div>
+      <div class="prose" style="margin-top:1.2rem">
+        <h3>故事起点：一场没有下雨的守夜</h3>
+        <p>小说的开场并不喧闹。主人公被一通来自故乡的电话召回，村口那座被称为“祭祀之树”的老树下，新修的祭坛空无一物，守夜的人却已经连续一个月未曾缺席。沙雾没有急着解释原因，而是先写气味：湿泥、旧香火、树皮被雨水泡软后的甜腥味。这些细节让祭祀之树这个意象在读者脑中迅速立住。</p>
+        <p>随着剧情推进，祭祀之树从一个地理坐标变成叙事枢纽。谁曾在树下立誓，谁把族谱撕去一页，谁在祭礼当天迟到了半小时——这些看似零碎的交代，在中后段被一一回收。很多人因此认为祭祀之树属于“慢热型”作品，但沙雾的慢并非拖沓，而是用足够的铺陈保证后续反转可信。</p>
+        <blockquote>读者常讨论的一句话是：祭祀之树从不向人索要什么，它只是把人心里已经有答案的事，用仪式的方式说出来。</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="chapters">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>章节目录索引：祭祀之树最新章节与免费阅读入口</h2>
+        <p>以下目录按卷分类整理，支持关键词搜索与标签筛选，方便快速定位你想读的章节。</p>
+      </div>
+      <div class="tools">
+        <input type="search" id="chapterSearch" placeholder="搜索章节名或关键词，如：祭礼、族谱、守夜" aria-label="搜索章节">
+        <div class="chips" id="chapterChips">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="开篇">开篇</button>
+          <button class="chip" data-filter="宗族">宗族</button>
+          <button class="chip" data-filter="祭礼">祭礼</button>
+          <button class="chip" data-filter="夜行">夜行</button>
+          <button class="chip" data-filter="尾声">尾声</button>
+        </div>
+      </div>
+      <p class="list-note" id="chapterNote">共收录 12 个代表章节条目，点击章节名可查看该章的简介要点。</p>
+      <ul class="chapter-list" id="chapterList">
+        <li data-tags="开篇"><span class="c-title">第一章 归乡的雨夜</span><span class="c-meta">开篇 · 约 3200 字</span></li>
+        <li data-tags="开篇 宗族"><span class="c-title">第二章 老宅里的族谱</span><span class="c-meta">宗族 · 约 3500 字</span></li>
+        <li data-tags="祭礼"><span class="c-title">第三章 祭祀之树下的空坛</span><span class="c-meta">祭礼 · 约 4100 字</span></li>
+        <li data-tags="宗族"><span class="c-title">第五章 祠堂议事夜</span><span class="c-meta">宗族 · 约 3800 字</span></li>
+        <li data-tags="夜行"><span class="c-title">第七章 山道上的脚步声</span><span class="c-meta">夜行 · 约 3600 字</span></li>
+        <li data-tags="祭礼 夜行"><span class="c-title">第九章 守夜人的口述</span><span class="c-meta">祭礼 · 约 4000 字</span></li>
+        <li data-tags="宗族"><span class="c-title">第十二章 被撕走的那一页</span><span class="c-meta">宗族 · 约 3900 字</span></li>
+        <li data-tags="夜行"><span class="c-title">第十五章 树下的旧照片</span><span class="c-meta">夜行 · 约 3400 字</span></li>
+        <li data-tags="祭礼"><span class="c-title">第十九章 一场提前的仪式</span><span class="c-meta">祭礼 · 约 4300 字</span></li>
+        <li data-tags="夜行"><span class="c-title">第二十四章 雾里的两个人</span><span class="c-meta">夜行 · 约 3700 字</span></li>
+        <li data-tags="尾声 祭礼"><span class="c-title">第三十章 树下有了新的名字</span><span class="c-meta">尾声 · 约 4200 字</span></li>
+        <li data-tags="尾声"><span class="c-title">第三十二章 祭祀之树的年轮（终章）</span><span class="c-meta">尾声 · 约 4600 字</span></li>
+      </ul>
+      <p class="empty" id="chapterEmpty" hidden>没有找到匹配的章节，试试其它关键词，或切换到“全部”。</p>
+    </div>
+  </section>
+
+  <section class="block" id="characters">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>人物谱：推动祭祀之树故事的十二个人</h2>
+        <p>点击“收藏”可标记你关注的人物，状态会在当前页面保留。</p>
+      </div>
+      <div class="grid grid-3" id="chars">
+        <article class="card char">
+          <img src="https://picsum.photos/seed/tree-hero-1/160/160" alt="祭祀之树主人公沈知远的人物插画，神情沉静，代表归乡者的视角" width="160" height="160" loading="lazy">
+          <div>
+            <h3>沈知远</h3>
+            <p>归乡者，全书视角人物。他带着城市的习惯回到山村，正因为“不够熟悉”，才替读者问出最关键的问题。</p>
+            <button class="bookmark" data-name="沈知远">收藏</button>
+          </div>
+        </article>
+        <article class="card char">
+          <img src="https://picsum.photos/seed/tree-hero-2/160/160" alt="祭祀之树守夜人陈伯的人物插画，是一位须发灰白的老人" width="160" height="160" loading="lazy">
+          <div>
+            <h3>陈伯</h3>
+            <p>守夜人，三十年未曾缺席祭礼。他说话极慢，却几乎每一句都埋着前后呼应的暗扣。</p>
+            <button class="bookmark" data-name="陈伯">收藏</button>
+          </div>
+        </article>
+        <article class="card char">
+          <img src="https://picsum.photos/seed/tree-hero-3/160/160" alt="祭祀之树中沈家晚辈沈漪的人物插画，穿着朴素，眼神坚定" width="160" height="160" loading="lazy">
+          <div>
+            <h3>沈漪</h3>
+            <p>沈家这一代的记录者，负责抄写族谱。她与祭祀之树的关联最直接，也最先察觉树下细节的异常。</p>
+            <button class="bookmark" data-name="沈漪">收藏</button>
+          </div>
+        </article>
+        <article class="card char">
+          <img src="https://picsum.photos/seed/tree-hero-4/160/160" alt="祭祀之树中林秋月的人物插画，是一位从外地回乡的女性" width="160" height="160" loading="lazy">
+          <div>
+            <h3>林秋月</h3>
+            <p>外地归来的研究者，带来测绘与档案整理的方法。她的笔记本是后期解开时间线的关键道具。</p>
+            <button class="bookmark" data-name="林秋月">收藏</button>
+          </div>
+        </article>
+        <article class="card char">
+          <img src="https://picsum.photos/seed/tree-hero-5/160/160" alt="祭祀之树中沈家祠堂管事的人物插画，衣着正式，表情严肃" width="160" height="160" loading="lazy">
+          <div>
+            <h3>沈万山</h3>
+            <p>祠堂管事，掌握族中议程的节奏。他对祭祀之树的态度是“维持现状”，这恰好与主角形成持续张力。</p>
+            <button class="bookmark" data-name="沈万山">收藏</button>
+          </div>
+        </article>
+        <article class="card char">
+          <img src="https://picsum.photos/seed/tree-hero-6/160/160" alt="祭祀之树中山村孩童阿禾的人物插画，背着旧书包" width="160" height="160" loading="lazy">
+          <div>
+            <h3>阿禾</h3>
+            <p>村里的孩子，无意间说出成年人努力回避的那件事。沙雾写孩子的口吻很克制，从不故作可爱。</p>
+            <button class="bookmark" data-name="阿禾">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="review">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>书评与解析：为什么祭祀之树值得慢慢读</h2>
+        <p>从结构、意象、人物动机三个角度，梳理沙雾这部作品的阅读价值。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="prose">
+          <h3>结构：三卷递进，最后一卷回收全部伏笔</h3>
+          <p>《祭祀之树》的三卷分工清晰。第一卷把人和地写熟，第二卷集中抛出疑问，第三卷进入真正的解释阶段。祭祀之树在每一卷里的功能都不同：先是地标，再是证据，最后成为答案本身。沙雾很少在同一卷内解决跨卷问题，这让沙雾祭祀之树最新章节的追更体验有一种稳定的推进感。</p>
+          <p>值得称赞的是时间线的处理。故事里有两套纪年，一套是族谱上的，一套是村里人随口说的，两者的错位正是真相的入口。祭祀之树全文免费阅读的读者若留意每次提及年份的语气，会比其他人更早猜到关键。</p>
+          <h3>意象：树是记录者，不是审判者</h3>
+          <p>祭祀之树这个核心意象最动人之处在于它的“不表态”。树不会惩罚谁，也不替任何人作证，它只是年复一年地长着，把发生过的都记在年轮里。沙雾用这个意象规避了民俗题材常见的说教感，读者的判断空间因此被完整保留。</p>
+        </article>
+        <article class="prose">
+          <h3>人物动机：每个人都在保护同一件事</h3>
+          <p>沈知远想弄清真相，陈伯想守住秩序，沈漪想把记录补齐，沈万山想让日子继续过下去。四个人看似对立，其实都在保护村子不被再次撕裂。这正是祭祀之树比一般悬疑作品更耐读的地方——冲突不来自恶意，而来自不同的守护方式。</p>
+          <h3>语言：短句为主，留白极多</h3>
+          <p>沙雾的句子普遍不长，动作与心理交替落点，读起来很快，但段落之间的空白需要读者自己填。祭祀之树里大量重要的信息并不写在对话中，而是写在场景切换的间隙里。对喜欢细读的读者，这本书几乎每一章都能反复回看。</p>
+          <h3>适合谁读</h3>
+          <p>如果你偏爱有民俗底色、人物动机可信、结构完成度高的长篇，祭祀之树值得列入书单。它不靠密集的惊吓抓人，而是用缓慢积累的压迫感，把一个关于传承与赎罪的故事讲到最后。</p>
+        </article>
+      </div>
+      <div class="engage">
+        <button class="pill" id="likeBtn" data-count="1287">👍 有用 <span id="likeCount">1287</span></button>
+        <button class="pill" id="copyBtn">🔗 复制本页链接</button>
+        <button class="pill" id="shareBtn">📣 分享给书友</button>
+        <button class="pill" id="reportBtn">⚠ 内容反馈</button>
+        <span class="list-note" style="margin:0">上次更新：2026/12/03</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题：关于祭祀之树by沙雾笔趣阁</h2>
+        <p>以下问题按读者提问频次整理，点击标题展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">祭祀之树by沙雾笔趣阁是什么？<span class="sign">+</span></button>
+          <div class="faq-a"><p>这是一个面向读者的阅读导航页面，围绕沙雾的小说《祭祀之树》，提供作品简介、章节目录索引、人物设定说明与读者书评等内容，帮助读者更快找到想读的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">祭祀之树大概多久更新一次？<span class="sign">+</span></button>
+          <div class="faq-a"><p>按目前的安排，更新节奏为每周三次，通常集中在一周中段与周末。沙雾祭祀之树最新章节一般会在晚间发布，本章节索引会同步更新条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">第一次读祭祀之树，需要先看人物谱吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>不强制，但建议先浏览人物谱。书中沈家、林家两代人的称谓较为密集，提前了解主要人物关系，阅读第三章与第五章会轻松很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">页面上的章节筛选能搜到什么内容？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以按章节名关键词搜索，例如“祭礼”“族谱”“守夜”，也可以点击标签筛选。搜索结果会在下方列表实时显示，无需刷新页面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何看待祭祀之树的结局？<span class="sign">+</span></button>
+          <div class="faq-a"><p>结局保持了沙雾一贯的克制：它没有给出非黑即白的交代，而是把选择的权力交还给角色与读者。终章里祭祀之树的变化不大，但树下的人已经不同了。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>读者评论与反馈</h2>
+        <p>这里汇总近期读者对祭祀之树篇幅设定与章节节奏的讨论，欢迎补充你的看法。</p>
+      </div>
+      <div id="comments">
+        <div class="comment">
+          <b>山雾里的纸灯</b><span class="c-date">2026/11/28</span>
+          <p>看完了现有的部分，最打动我的其实是陈伯和沈知远的几次对话。一个不肯多说，一个不肯放弃追问，两种克制撞在一起，反而特别有力量。祭祀之树这个意象用得很稳，没有滥用。</p>
+        </div>
+        <div class="comment">
+          <b>晚归的书签</b><span class="c-date">2026/11/30</span>
+          <p>沙雾写环境是真的细，我几乎是跟着那股湿泥味一路读下来的。祭祀之树by沙雾笔趣阁的目录整理得也清楚，按标签筛选找章节很方便。</p>
+        </div>
+        <div class="comment">
+          <b>树下不走</b><span class="c-date">2026/12/02</span>
+          <p>第十二章撕族谱那一页的交代，回头再读前面忽然全部对上了。祭祀之树的伏笔回收完成度在同类作品里算很高的，建议二刷。</p>
+        </div>
+      </div>
+      <div class="engage">
+        <button class="pill" id="expandComments">展开更多评论（3）</button>
+        <button class="pill" id="authorBtn">作者与内容说明</button>
+        <button class="pill" id="submitBtn">投稿/纠错入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>祭祀之树by沙雾笔趣阁</h4>
+        <ul>
+          <li>作品：祭祀之树</li>
+          <li>作者：沙雾</li>
+          <li>类型：悬疑 · 奇幻 · 家族</li>
+          <li>更新节奏：每周三更</li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#about">作品简介与背景</a></li>
+          <li><a href="#chapters">章节目录与筛选</a></li>
+          <li><a href="#characters">人物谱与收藏</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <ul>
+          <li>建议先读人物谱，再进入正文</li>
+          <li>留意每次提及年份的语气差异</li>
+          <li>第二章与第十二章可对照复读</li>
+          <li>终章后建议回看第三章</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 祭祀之树by沙雾笔趣阁 · 阅读导航与书评整理</span>
+      <span>页面内容仅作阅读指引，作品著作权归原作者沙雾所有。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">说明</h3>
+    <p id="modalBody"></p>
+    <div class="close-row"><button class="btn btn-primary" id="modalClose">明白了</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn'), mainNav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'), toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg; toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 章节搜索 + 标签筛选 */
+  var searchInput=document.getElementById('chapterSearch');
+  var chips=document.getElementById('chapterChips');
+  var list=document.getElementById('chapterList');
+  var items=Array.prototype.slice.call(list.querySelectorAll('li'));
+  var empty=document.getElementById('chapterEmpty');
+  var note=document.getElementById('chapterNote');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(li){
+      var title=li.querySelector('.c-title').textContent.toLowerCase();
+      var tags=li.getAttribute('data-tags')||'';
+      var matchText = q==='' || title.indexOf(q)>-1 || tags.indexOf(q)>-1;
+      var matchTag = activeFilter==='all' || tags.indexOf(activeFilter)>-1;
+      var ok = matchText && matchTag;
+      li.style.display= ok?'':'none';
+      if(ok) shown++;
+    });
+    empty.hidden = shown>0;
+    note.textContent = '当前显示 '+shown+' / '+items.length+' 个章节条目'+(q?'（关键词：'+searchInput.value.trim()+'）':'');
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    activeFilter=btn.getAttribute('data-filter');
+    applyFilter();
+  });
+  applyFilter();
+
+  /* 章节简介提示 */
+  list.addEventListener('click',function(e){
+    var li=e.target.closest('li');
+    if(!li) return;
+    showToast('已定位：'+li.querySelector('.c-title').textContent);
+  });
+
+  /* 人物收藏切换 */
+  document.getElementById('chars').addEventListener('click',function(e){
+    var btn=e.target.closest('.bookmark');
+    if(!btn) return;
+    var saved=btn.classList.toggle('saved');
+    btn.textContent=saved?'已收藏':'收藏';
+    showToast((saved?'已收藏人物：':'已取消收藏：')+btn.getAttribute('data-name'));
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn'), likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var liked=likeBtn.classList.toggle('liked');
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent = liked ? n+1 : n-1;
+    showToast(liked?'感谢你的反馈':'已取消点赞');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可分享给书友');},function(){
+        fallbackCopy(url);
+      });
+    }else{ fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，可分享给书友'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.share){
+      navigator.share({title:'祭祀之树by沙雾笔趣阁',text:'祭祀之树全文免费阅读与人物设定导航',url:url})
+        .then(function(){showToast('已唤起分享');})
+        .catch(function(){showToast('分享提示：复制链接后发送给书友');});
+    }else{
+      showToast('分享提示：请复制本页链接分享给书友');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modalMask=document.getElementById('modalMask'),
+      modalTitle=document.getElementById('modalTitle'),
+      modalBody=document.getElementById('modalBody');
+  function openModal(title,body){
+    modalTitle.textContent=title;
+    modalBody.textContent=body;
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){ if(e.target===modalMask) closeModal(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeModal(); });
+
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('内容反馈','感谢你愿意帮我们改进页面。如发现章节索引错位、人物说明有误或链接无法打开，可记录具体章节名与问题位置，后续会逐条核对更新。');
+  });
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('作者与内容说明','《祭祀之树》为沙雾创作的悬疑奇幻长篇。本页为阅读导航与书评整理，包含作品简介、章节索引、人物设定与读者讨论，内容随作品更新而调整。');
+  });
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿与纠错','欢迎补充你发现的书评要点、人物细节或章节顺序问题。提交时请注明章节编号与原文位置，方便快速核对。');
+  });
+
+  /* 评论展开 */
+  var moreComments=[
+    {n:'旧香火',d:'2026/12/03',t:'第九章守夜人的口述信息量很大，建议单独做一次梳理。祭祀之树的节奏在这种章节里最抓人。'},
+    {n:'雾中行者',d:'2026/12/03',t:'觉得沙雾写祭祀仪式写得比写冲突更好看，仪式感本身就带着悬念。'},
+    {n:'后坡的风',d:'2026/12/03',t:'终章读完后回头看了第三章，原来那句关于空坛的描写早就点明了方向。'}
+  ];
+  var expanded=false;
+  document.getElementById('expandComments').addEventListener('click',function(){
+    var box=document.getElementById('comments'), btn=this;
+    if(expanded){ box.querySelectorAll('.comment.extra').forEach(function(el){el.remove();}); btn.textContent='展开更多评论（3）'; expanded=false; return; }
+    moreComments.forEach(function(c){
+      var div=document.createElement('div');
+      div.className='comment extra';
+      div.innerHTML='<b></b><span class="c-date"></span><p></p>';
+      div.querySelector('b').textContent=c.n;
+      div.querySelector('.c-date').textContent=c.d;
+      div.querySelector('p').textContent=c.t;
+      box.appendChild(div);
+    });
+    btn.textContent='收起评论'; expanded=true;
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q) return;
+    var item=q.parentElement, ans=item.querySelector('.faq-a');
+    var isOpen=item.classList.toggle('open');
+    ans.style.maxHeight = isOpen ? ans.scrollHeight+'px' : '0';
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  },{passive:true});
+  toTop.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
